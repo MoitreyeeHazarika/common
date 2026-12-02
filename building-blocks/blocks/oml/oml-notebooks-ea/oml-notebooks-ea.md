@@ -69,23 +69,23 @@ You can access the Notebooks page from the left navigation pane of Oracle Machin
 To access the Notebooks page:
 1. Go to the Oracle Machine Learning UI left navigation pane, and click **Notebooks** under Projects.
 
-	![Left Navigation](images/notebooks-ea-leftnav.png)
+    ![Left Navigation](images/notebooks-ea-leftnav.png)
 
-	Alternatively, you can click **Notebooks** under Quick Actions on the home page to open the Notebooks page. 
+    Alternatively, you can click **Notebooks** under Quick Actions on the home page to open the Notebooks page. 
 
 2. This opens the OML Notebooks page.
 
-	![OML Notebooks page](images/notebooks-ea-page.png)
+    ![OML Notebooks page](images/notebooks-ea-page.png)
 
-Here, you have the option to:
-* **Create:** Click Create to create a new notebook.
-* **Edit:** Click on a notebook row to select it and click **Edit.** You can edit the notebook name, and add comments in the Edit Notebook dialog box.
-* **Delete:** Click on a notebook row to select it and click **Delete.**
-* **Duplicate:** Click on a notebook row to select it , and click **Duplicate.** This creates a copy of a notebook, and the duplicate copy of the is listed on the Notebooks page with the suffix `_1` in the notebook name.
-* **Save as Template:** To save a notebook as a template, select the notebook and click **Save as Template.** In the Save as Template dialog, you can define the location of the template to save it in Personal or Shared under Templates.
-* **Import:** To import a notebook, click **Import.** The following notebook formats are supported for import - ``.json`` , ``.zpln`` (Zeppelin notebook), ``.ipynb`` (Jupyter notebook) and ``.dsnb`` (native). Select the project and workspace in which to import the notebook.
-* **Export:** To export a notebook, click **Export.** You can export Noteboooks in the `.dsnb` format, Zeppelin format (`.json` ) file and in Jupyter format (`.ipynb`), and later import them in to the same or a different environment. You can also export the notebook in HTML format, and optionally exclude paragraph code, results, and timestamps.
-* **Version:** To create versions of a notebook, select it and click **Version.** The Versions page for that particular notebook opens. Here, you can create a new version of the notebook by clicking **+Version.** The Create Version dialog opens. Enter a name of the notebook version, a description, and click **OK.** The new version of the notebook gets created by the same name with a suffix `_2` for the second version. For subsequent versions, suffix (number) increments by one. To revert to an older version by clicking Revert Version. You also have the option to delete any version of the notebook. Click **Back to Notebooks** to go to the OML Notebooks page.
+    Here, you have the option to:
+    * **Create:** Click Create to create a new notebook.
+    * **Edit:** Click on a notebook row to select it and click **Edit.** You can edit the notebook name, and add comments in the Edit Notebook dialog box.
+    * **Delete:** Click on a notebook row to select it and click **Delete.**
+    * **Duplicate:** Click on a notebook row to select it , and click **Duplicate.** This creates a copy of a notebook, and the duplicate copy of the is listed on the Notebooks page with the suffix `_1` in the notebook name.
+    * **Save as Template:** To save a notebook as a template, select the notebook and click **Save as Template.** In the Save as Template dialog, you can define the location of the template to save it in Personal or Shared under Templates.
+    * **Import:** To import a notebook, click **Import.** The following notebook formats are supported for import - ``.json`` , ``.zpln`` (Zeppelin notebook), ``.ipynb`` (Jupyter notebook) and ``.dsnb`` (native). Select the project and workspace in which to import the notebook.
+    * **Export:** To export a notebook, click **Export.** You can export Noteboooks in the `.dsnb` format, Zeppelin format (`.json` ) file and in Jupyter format (`.ipynb`), and later import them in to the same or a different environment. You can also export the notebook in HTML format, and optionally exclude paragraph code, results, and timestamps.
+    * **Version:** To create versions of a notebook, select it and click **Version.** The Versions page for that particular notebook opens. Here, you can create a new version of the notebook by clicking **+Version.** The Create Version dialog opens. Enter a name of the notebook version, a description, and click **OK.** The new version of the notebook gets created by the same name with a suffix `_2` for the second version. For subsequent versions, suffix (number) increments by one. To revert to an older version by clicking Revert Version. You also have the option to delete any version of the notebook. Click **Back to Notebooks** to go to the OML Notebooks page.
 
 This completes the task of accessing Oracle Machine Learning Notebooks.
 
@@ -96,11 +96,11 @@ In this task, you will create a new notebook, and add paragraphs to connect to t
 To learn about Conda, refer to [Use the Conda Interpreter in a Notebook Paragraph](https://docs.oracle.com/en/database/oracle/machine-learning/oml-notebooks/omlug/run-notebook-conda-interpreter.html).
 
 1. On the Notebooks page, click **Create.**
-		![Create OML Notebooks](images/notebooks-ea-create.png)
+    ![Create OML Notebooks](images/notebooks-ea-create.png)
 2. In the Create Notebook dialog, enter the name `Test Notebook` in the **Name** field and click **OK.** The notebook is created and it opens in the notebook editor.
-		![Create Notebook dialog](images/test-notebook-ea.png)
+    ![Create Notebook dialog](images/test-notebook-ea.png)
 
-	You can now use the **Test Notebook** to create a Markdown paragraph, SQL paragraph, Python, R and Conda paragraphs.   
+    You can now use the **Test Notebook** to create a Markdown paragraph, SQL paragraph, Python, R and Conda paragraphs.   
 
 ### Task 3.1: Use the Markdown interpreter and display static html from Markdown plain text
 
@@ -109,53 +109,53 @@ In this task, you will use the Markdown interpreter, and display the formatted t
 
 1. In the first paragraph, type `%md` and press Enter.
 2. Type the following:
-	* To format the text in bold, type the text Hello World inside a double asterisk pair, and press Enter.
-	* To format the text in italics, type the text Hello World either inside an asterisk pair or an underscore pair, and click the Run
+    * To format the text in bold, type the text Hello World inside a double asterisk pair, and press Enter.
+    * To format the text in italics, type the text Hello World either inside an asterisk pair or an underscore pair, and click the Run
 
-	Alternatively, you may copy the code and paste it in the notebook just below %md, and click the Run icon run icon as shown in the screenshot:
-	```
-	<copy>
-	**Hello World**
-  *Hello World*
-  _Hello World_
-	</copy>
-	```
+    Alternatively, you may copy the code and paste it in the notebook just below %md, and click the Run icon run icon as shown in the screenshot:
+    ```
+    <copy>
+    **Hello World**
+    *Hello World*
+    _Hello World_
+    </copy>
+    ```
 
-	After running the paragraph, the output is displayed, and a new paragraph is automatically created. Also, you can manually create additional paragraphs.
-	![Markdown paragraph](images/test-nb-md-run.png)
+    After running the paragraph, the output is displayed, and a new paragraph is automatically created. Also, you can manually create additional paragraphs.
+    ![Markdown paragraph](images/test-nb-md-run.png)
 
 3. Hover your cursor over the lower border of the paragraph and click ![add MD paragraph](images/add-md-para.png) to add another Markdown paragraph.
 
-	![Add Markdown paragraph](images/add-md-para-icon.png)
+    ![Add Markdown paragraph](images/add-md-para-icon.png)
 
 4. To display the text in a bulleted list, prefix * (asterisk) to the text Hello World We welcome you, as shown in the screenshot below.
 
-	```
-	<copy>
-	* Hello World
-	* We welcome you
-	</copy>
+    ```
+    <copy>
+    * Hello World
+    * We welcome you
+    </copy>
 
-	```
+    ```
 5. Add another Markdown paragraph. Here, you will use Markdown tags to display the text in heading 1 (H1), heading 2 (H2) and heading 23 (H3). For H1, H2, and H3, add one, two, and three hashes before the text Hello World respectively.
 
-	```
-	<copy>
-	# Hello World
-	# Hello World
-	### Hello World
-	</copy>
+    ```
+    <copy>
+    # Hello World
+    # Hello World
+    ### Hello World
+    </copy>
 
-	```
+    ```
 6. Now, scroll up the notebook and click the Run All icon present in the notebook toolbar, as shown in the screenshot here.
 
-	![Run all paragraphs](images/test-nb-run-all.png)
+    ![Run all paragraphs](images/test-nb-run-all.png)
 
 7. A message appears asking you to confirm whether to run all the paragraphs of the notebook. Click **Confirm.**
-	![Confirm Run all](images/confirm-run.png)
+    ![Confirm Run all](images/confirm-run.png)
 
-	The two paragraphs run and the output is displayed in the respective paragraphs, as shown in the screenshot.
-		![Markdown paragraphs output](images/md-output2.png)
+    The two paragraphs run and the output is displayed in the respective paragraphs, as shown in the screenshot.
+        ![Markdown paragraphs output](images/md-output2.png)
 This completes the task of using the Markdown interpreter to generate HTML in your notebook. 
 ### Task 3.2: Use the SQL Interpreter and run SQL Statements
 
@@ -165,31 +165,31 @@ Let’s create another paragraph to use the SQL interpreter and run SQL statemen
 
 1. To create a SQL paragraph, hover your cursor over the lower border of the paragraph and click on the **Add sql Paragraph** icon to add a SQL paragraph.
 
-	![Add SQL paragraph icon](images/add-sql-toolbar.png)
+    ![Add SQL paragraph icon](images/add-sql-toolbar.png)
 
-	You may also choose to click on the Add Paragraph icon ![Add](images/add.png) to manually create a new paragraph. Then type ``%sql`` and press Enter to call the SQL interpreter.
+    You may also choose to click on the Add Paragraph icon ![Add](images/add.png) to manually create a new paragraph. Then type ``%sql`` and press Enter to call the SQL interpreter.
 
 2. Type the following command and click the run icon .
 
-	```
-	<copy>
-	select * from SH.COUNTRIES
-	</copy>
-	```
+    ```
+    <copy>
+    select * from SH.COUNTRIES
+    </copy>
+    ```
 
-	* The command returns the COUNTRIES table present in the SH schema in a tabular format, as shown in the screenshot. You can also view the data in various visual format by clicking on any of the chart icons, as highlighted in the screenshot here:
-	![SQL paragraph output](images/sql-output.png)
+    * The command returns the COUNTRIES table present in the SH schema in a tabular format, as shown in the screenshot. You can also view the data in various visual format by clicking on any of the chart icons, as highlighted in the screenshot here:
+    ![SQL paragraph output](images/sql-output.png)
 
-	* Click on the histogram icon to view the table in a histogram. Hover your cursor over each bar to view the details for each country:
-	![SQL paragraph output](images/sql-output-histogram.png)
-	* You can adjust the settings and visual output by clicking on the **Settings** icon on the paragraph toolbar, highlighted in red. Clicking the settings icon opens the **Settings** dialog. Here, click on the **Setup** tab to customize the output to view.
-	![SQL paragraph output](images/output-settings.png)
-	* Click on each of the fields to choose various output options. In this customized output, the COUNTRY REGION ID and COUNTRY NAME in the **Series to Show** and **Group By** fields respectively. The histogram now shows an additional series - country region and the full name of the country along with the country code.
-	![SQL paragraph output](images/output-settings2.png)
-	* Click on the **Height** field and enter values as applicable to adjust the setting to allow scrolling and limit vertical height of the result.
-	![SQL paragraph output](images/output-settings3.png)
-	* Click on the **Customization** tab in the **Settings** dialog to customize the visualization. Here, the layout of the histogram is changed to horizontal and the color is changed to red for the series COUNTRY NAME.
-	![SQL paragraph output](images/output-settings-cust.png)
+    * Click on the histogram icon to view the table in a histogram. Hover your cursor over each bar to view the details for each country:
+    ![SQL paragraph output](images/sql-output-histogram.png)
+    * You can adjust the settings and visual output by clicking on the **Settings** icon on the paragraph toolbar, highlighted in red. Clicking the settings icon opens the **Settings** dialog. Here, click on the **Setup** tab to customize the output to view.
+    ![SQL paragraph output](images/output-settings.png)
+    * Click on each of the fields to choose various output options. In this customized output, the COUNTRY REGION ID and COUNTRY NAME in the **Series to Show** and **Group By** fields respectively. The histogram now shows an additional series - country region and the full name of the country along with the country code.
+    ![SQL paragraph output](images/output-settings2.png)
+    * Click on the **Height** field and enter values as applicable to adjust the setting to allow scrolling and limit vertical height of the result.
+    ![SQL paragraph output](images/output-settings3.png)
+    * Click on the **Customization** tab in the **Settings** dialog to customize the visualization. Here, the layout of the histogram is changed to horizontal and the color is changed to red for the series COUNTRY NAME.
+    ![SQL paragraph output](images/output-settings-cust.png)
 
 This completes the task of connecting to the SQL interpreter and running SQL commands in your notebook. 
 ### Task 3.3: Use the PL/SQL Interpreter and run PL/SQL Scripts
@@ -197,57 +197,58 @@ This completes the task of connecting to the SQL interpreter and running SQL com
 In this task, you will create another paragraph to call the PL/SQL interpreter and run PL/SQL scripts:
 
 1. To create a PL/SQL paragraph, hover your cursor over the lower border of the paragraph and click on the **Add sql Script Paragraph** icon to add a PL/SQL paragraph.
-	![Add PLSQL paragraph](images/add-sql-script-toolbar.png)
+    ![Add PLSQL paragraph](images/add-sql-script-toolbar.png)
 
 2. Type the following command and click the run icon. Alternatively, you can press Shift+Enter keys to run the paragraph.
 
-	```
-	<copy>
-	CREATE TABLE small_table
-	(
-	NAME VARCHAR(200),
-	ID1 INTEGER,
-	ID2 VARCHAR(200),
-	ID3 VARCHAR(200),
-	ID4 VARCHAR(200),
-	TEXT VARCHAR(200)
-	);
+    ```
+    <copy>
+    CREATE TABLE small_table
+    (
+    NAME VARCHAR(200),
+    ID1 INTEGER,
+    ID2 VARCHAR(200),
+    ID3 VARCHAR(200),
+    ID4 VARCHAR(200),
+    TEXT VARCHAR(200)
+    );
 
-	BEGIN
-	FOR i IN 1..100 LOOP
-	INSERT INTO small_table VALUES ('Name_'||i, i,'ID2_'||i,'ID3_'||i,'ID4_'||i,'TEXT_'||i);
-	END LOOP;
-	COMMIT;
-	END;
-	</copy>
-	```
-	The PL/SQL script successfully creates the table SMALL_TABLE. The PL/SQL script in this example contains two parts:
-	* The first part of the script contains the SQL statement CREATE TABLE to create a table named small_table. It defines the table name, table column, data types, and size. In this example, the column names are NAME, ID1, ID2, ID3, ID4, and TEXT.
+    BEGIN
+    FOR i IN 1..100 LOOP
+    INSERT INTO small_table VALUES ('Name_'||i, i,'ID2_'||i,'ID3_'||i,'ID4_'||i,'TEXT_'||i);
+    END LOOP;
+    COMMIT;
+    END;
+    </copy>
+    ```
 
-	* The second part of the script begins with the keyword BEGIN. It inserts 100 rows into the table small_table
+    The PL/SQL script successfully creates the table SMALL_TABLE. The PL/SQL script in this example contains two parts:
+    * The first part of the script contains the SQL statement CREATE TABLE to create a table named small_table. It defines the table name, table column, data types, and size. In this example, the column names are NAME, ID1, ID2, ID3, ID4, and TEXT.
+
+    * The second part of the script begins with the keyword BEGIN. It inserts 100 rows into the table small_table
 
 
-	![PLSQL output](images/plsql-output.png)
+    ![PLSQL output](images/plsql-output.png)
 This completes the task of connecting to the PL/SQL interpreter and running PL/SQL scripts in your notebook.  
 ### Task 3.4: Use the Python Interpreter and run Python Statements
 Let’s create another paragraph to call the Python interpreter and run Python statements:
 
 1. To connect to the Python interpreter, hover your cursor over the lower border of the paragraph and click on the **Add OML4Py Paragraph** icon.
-	![Add OML4Py Paragraph](images/add-py-para-toolbar.png)
+    ![Add OML4Py Paragraph](images/add-py-para-toolbar.png)
 
 2. Type the following command and click the run icon.
 
-	```
-	<copy>
-	import pandas as pd
-	import oml
-	DATA = oml.sync(table = "SUPPLEMENTARY_DEMOGRAPHICS", schema = "SH")
-	z.show(DATA.head())
-	</copy>
-	```
-	The z.show command displays the SUPPLEMENTARY_DEMOGRAPHICS table present in the SH schema, as shown in the screenshot here. Use the z.show command to display Python objects, proxy object content, and to display the desired data in the notebook. You will learn more about z.show in the lab on Oracle Machine Learning for Python.
+    ```
+    <copy>
+    import pandas as pd
+    import oml
+    DATA = oml.sync(table = "SUPPLEMENTARY_DEMOGRAPHICS", schema = "SH")
+    z.show(DATA.head())
+    </copy>
+    ```
+    The z.show command displays the SUPPLEMENTARY_DEMOGRAPHICS table present in the SH schema, as shown in the screenshot here. Use the z.show command to display Python objects, proxy object content, and to display the desired data in the notebook. You will learn more about z.show in the lab on Oracle Machine Learning for Python.
 
-	![OML4Py output](images/py-output.png)
+    ![OML4Py output](images/py-output.png)
 
 This completes the task of connecting to the Python interpreter and running Python commands in your notebook.
 ### Task 3.5: Use the R Interpreter and run R Statements
@@ -259,51 +260,51 @@ In this task, you will use the R interpreter and run R statements:
 * Create a database table
 * Explore and visualize the data
 
->*Note:* The ORE library is pre-loaded and available.
+>**Note:** The ORE library is pre-loaded and available.
 
 1. To connect to the R interpreter, hover your cursor over the lower border of the paragraph and click on the **Add OML4R Paragraph** icon.
-	![Add R Paragraph](images/add-r-para-toolbar.png)
+    ![Add R Paragraph](images/add-r-para-toolbar.png)
 2. To import R Libraries, run the following command:
 
- 	```
-	<copy>
-	%r
-	library(ORE)
-	library(lattice)
+        ```
+    <copy>
+    %r
+    library(ORE)
+    library(lattice)
 
-	options(ore.warn.order=FALSE)
-	</copy>
-	```
-	![Load R libraries](images/load-ore-lattice.png)
+    options(ore.warn.order=FALSE)
+    </copy>
+    ```
+    ![Load R libraries](images/load-ore-lattice.png)
 
 3. In this step, run the following script in an R paragraph to create the Iris dataset:
 
-	```
-	<copy>
-	%r
-	library(ORE)
+    ```
+    <copy>
+    %r
+    library(ORE)
 
-	if (ore.exists("IRIS_R")) ore.drop(table="IRIS_R")
+    if (ore.exists("IRIS_R")) ore.drop(table="IRIS_R")
 
-	ore.create(iris, table = "IRIS_R", overwrite=TRUE)
+    ore.create(iris, table = "IRIS_R", overwrite=TRUE)
 
-	ore.exec("ANALYZE TABLE IRIS_R COMPUTE STATISTICS")
+    ore.exec("ANALYZE TABLE IRIS_R COMPUTE STATISTICS")
 
-	z.show(cat("Shape:", dim(IRIS_R)))
-	</copy>
-	```
-	![Create IRIS table](images/create-iris-temp.png)
+    z.show(cat("Shape:", dim(IRIS_R)))
+    </copy>
+    ```
+    ![Create IRIS table](images/create-iris-temp.png)
 
-	
+
 4. 	Run the following SQL command to view the dataset:
 
-	```
-	<copy>
-	%sql
-	select * from OMLUSER.IRIS_R
-	</copy>
-	```
-	![View IRIS table](images/iris-temp-table.png)
+    ```
+    <copy>
+    %sql
+    select * from OMLUSER.IRIS_R
+    </copy>
+    ```
+    ![View IRIS table](images/iris-temp-table.png)
 
 
 
@@ -321,35 +322,35 @@ This step demonstrates how to create the OML4Py Classification notebook based on
 
 1. Go to the Examples page by clicking the Cloud menu icon ![Cloud menu icon](images/cloud-menu-icon.png)  on the top left corner of the page to open the left navigation menu. On the left navigation menu, click **Templates** and then click **Examples**.
 
-	![Left Navigation menu - Examples](images/left-nav-pane-examples.png)
+    ![Left Navigation menu - Examples](images/left-nav-pane-examples.png)
 
-  Alternatively, on the Oracle Machine Learning home page, click **Examples** in the Quick Actions section to go Examples.
+    Alternatively, on the Oracle Machine Learning home page, click **Examples** in the Quick Actions section to go Examples.
 
-	![The Oracle Machine Learning UI home page](images/homepage-examples.png)
+    ![The Oracle Machine Learning UI home page](images/homepage-examples.png)
 
 
 2. Navigate to the **OML4Py Classification DT** example template notebook. You can search for the notebook by typing in the name in the search box on the upper right corner of the page. Click on the grey box around the notebook. This highlights the notebook and enables the **Create Notebook** button. Click **Create Notebook**.
 
-	![The Create Notebook button activated with OML4Py Classification DT example notebook selected](images/classification-dt-example.png)
+    ![The Create Notebook button activated with OML4Py Classification DT example notebook selected](images/classification-dt-example.png)
 
 3. The Create Notebook dialog opens. The Name field displays the same name as the template with the suffix `(1)`. You can edit this name. In this example, we will retain the original name `OML4PY Classification DT`. Delete the suffix (1) and click **OK**.
 
-	> **Note:** In the Project field, the current user, project, and workspace is selected by default. You have the option to choose a different project or a workspace by clicking the edit icon here.  
+    > **Note:** In the Project field, the current user, project, and workspace is selected by default. You have the option to choose a different project or a workspace by clicking the edit icon here.
 
-	![Create Classification DT notebook dialog](images/create-notebook-classification.png)
+    ![Create Classification DT notebook dialog](images/create-notebook-classification.png)
 
 4. Once the notebook is created, the message _This Notebook was created in project "OMLUSER Project" and will appear under the Notebooks Listing "_ is displayed, as shown in the screenshot. The notebook is now available on the Notebooks page. You may also click **Open Notebook** in the message dialog to open the notebook directly from here.
 
-	![The notebook created message for the OML4Py Classification DT notebook](images/notebook-created-message.png)
+    ![The notebook created message for the OML4Py Classification DT notebook](images/notebook-created-message.png)
 
 5. To view the notebook that you just created, click the Cloud menu icon ![Cloud menu icon](images/cloud-menu-icon.png) on the top left corner of the page to open the left navigation menu. Click **Notebooks** to go to the Notebooks page.
 
-	![Notebooks entry in the left navigation menu](images/left-nav-pane-notebooks.png)
+    ![Notebooks entry in the left navigation menu](images/left-nav-pane-notebooks.png)
 
 6. The OML4PY Classification DT notebook is now listed on the Notebooks page, as shown in the screenshot. Click it to open the notebook in the Notebooks editor. Note that you will run this notebook in the subsequent steps.
 
-	![The list of notebooks created as listed on the Listing page](images/notebook-listed.png)
-	
+    ![The list of notebooks created as listed on the Listing page](images/notebook-listed.png)
+
 
 This completes the task of creating a notebook from an Example template.
 
@@ -359,37 +360,35 @@ These steps demonstrate how to create the Time Series notebook based on the Exam
 
 1. Click the Cloud menu icon ![Cloud menu icon](images/cloud-menu-icon.png) on the top left corner of the page to open the left navigation menu. Click **Examples** under Templates to open the Examples page. 
 
-	![Examples entry in Left Navigation menu](images/left-nav-pane-examples.png)
+    ![Examples entry in Left Navigation menu](images/left-nav-pane-examples.png)
 
-If you choose to go to the home page, then click **Home** on the left navigation pane, and then click **Examples**.	
+    If you choose to go to the home page, then click **Home** on the left navigation pane, and then click **Examples**.	
 
 2. Navigate to the **OML4SQL Time Series ESM** example template notebook. You may type ESM in the search box on the upper right corner of the page to get a list of the ESM-related notebooks. Click the grey box around the notebook. This highlights the notebook and enables the **Create Notebook** button. Click **Create Notebook**.
 
-	![The Create Notebook button activated with OML4SQL Time Series notebook selected](images/oml4sql-time-series.png)
+    ![The Create Notebook button activated with OML4SQL Time Series notebook selected](images/oml4sql-time-series.png)
 
 3. The Create Notebook dialog opens. By default, the **Name** field displays the same name as the template with the suffix `(1)`. You can edit this field. In this example, let's remove the suffix and retain the original name **OML4SQL Time Series ESM** and click **OK**.
 
-	> **Note:** In the Project field, the current user, project and workspace is selected by default. You have the option to choose a different project or a workspace by clicking the edit icon here.  
+    > **Note:** In the Project field, the current user, project and workspace is selected by default. You have the option to choose a different project or a workspace by clicking the edit icon here.
 
-	![Create Time Series notebook dialog. The notebook is being created on the Example page.](images/create-notebook-time-series.png)
+    ![Create Time Series notebook dialog. The notebook is being created on the Example page.](images/create-notebook-time-series.png)
 
 4. Once the notebook is created, the message _This Notebook was created in project "OMLUSER Project" and will appear under the Notebooks Listing "_ is displayed. The notebook is now available on the Notebooks page. You may also click **Open Notebook** in the message dialog to open the notebook directly from here.
 
-	![The notebook created message for the Time Series notebook](images/notebook-created-message.png)
+    ![The notebook created message for the Time Series notebook](images/notebook-created-message.png)
 
 5. To view the notebook, click the Cloud menu icon ![Cloud menu icon icon](images/cloud-menu-icon.png) on the top left corner of the page to open the left navigation menu. Click **Notebooks** to go to the Notebooks page.
 
-	![The Notebooks entry in left navigation menu. It has the OML4SQL Time Series notebook selected on the Examples page on the right pane.](images/notebooks-left-nav-pane-esm.png)
+    ![The Notebooks entry in left navigation menu. It has the OML4SQL Time Series notebook selected on the Examples page on the right pane.](images/notebooks-left-nav-pane-esm.png)
 
 
 6. The notebook **Notebook "OML4SQL Time Series ESM** is now listed on the Notebooks page, as shown in the screenshot. Click on the notebook to open it in the Notebooks editor and work on it.
 
-	![The list of notebooks on the Listing page](images/notebook-list-1.png)
+    ![The list of notebooks on the Listing page](images/notebook-list-1.png)
 
 
 This completes the task of creating the Time Series notebook from the OML4SQL Time Series ESM Example template.
-
-
 
 ## Task 5: Work with Notebook Features
 
@@ -404,62 +403,62 @@ To edit an existing notebook:
 1. On the Oracle Machine Learning Notebook page, click the notebook name that you want to open. The selected notebook opens in the edit mode. 
 
 2. When the notebook is open, you can use the following notebook features from the  toolbars:
-![Notebook Edit options](images/notebook-ea-edit-options.png)
+    ![Notebook Edit options](images/notebook-ea-edit-options.png)
 
-* Click ![Run all paragraph](images/run-paragraphs-icon.png) to run all paragraphs in the notebook.
-* Click ![Invalidate Sessions](images/invalidate-sessions-icon.png) to invalidate and reset the notebook session.
-* Click ![Versioning](images/versioning-nb-editor.png) to create a new version this notebook, or to view the earlier versions of the notebook.
+    * Click ![Run all paragraph](images/run-paragraphs-icon.png) to run all paragraphs in the notebook.
+    * Click ![Invalidate Sessions](images/invalidate-sessions-icon.png) to invalidate and reset the notebook session.
+    * Click ![Versioning](images/versioning-nb-editor.png) to create a new version this notebook, or to view the earlier versions of the notebook.
 
-	- **Create Version:** Click this option to create a new version of this notebook. You have the option to provide a new name for the version, and a description about it. When you create a new notebook version, the paragraph results of each run session are stored in the versioned notebook. When you restore a notebook, its paragraph results are also restored. You can also create notebook versions from the editor. For more information, see Work with Notebook Versions in the Notebook Editor.
+        - **Create Version:** Click this option to create a new version of this notebook. You have the option to provide a new name for the version, and a description about it. When you create a new notebook version, the paragraph results of each run session are stored in the versioned notebook. When you restore a notebook, its paragraph results are also restored. You can also create notebook versions from the editor. For more information, see Work with Notebook Versions in the Notebook Editor.
 
-	- **View Version History:** Click this option to view the earlier versions of the notebook. You have the option to restore any earlier version, compare versions, and delete any earlier version that you created.
+        - **View Version History:** Click this option to view the earlier versions of the notebook. You have the option to restore any earlier version, compare versions, and delete any earlier version that you created.
 
-	>**Note:**  You can also create notebook versions, view version history, and delete older versions from the Versions option on Notebooks page option on the Notebooks page.
+        >**Note:**  You can also create notebook versions, view version history, and delete older versions from the Versions option on Notebooks page option on the Notebooks page.
 
-* Click ![Clear Results](images/clear-results.png) to clear paragraph results.
-* Click ![Clear Paragraph Dependencies](images/clear-para-dep-icon.png) clear paragraph dependencies to clear paragraph dependencies.
-* Click ![Export Notebook](images/export-icon.png) export notebook to export the notebook. You can export the notebook as a ``.dsnb`` file (OML Notebook), ``.zpln`` file (Zeppelin notebook) and ``.ipynb`` file (Jupyter notebook). You have these additional settings while exporting a notebook:
-![Export Notebook](images/export-notebook-dialog.png)
-	- **Exclude code:** Click to exclude the code in the notebook paragraphs. The exported notebook will only contain the paragraph outputs.
-	- **Exclude results:** Click to exclude the paragraph output. The exported notebook will only contain the codes in the paragraphs.
-	- **Exclude timestamps:** Click to exclude the timestamps from each paragraph.
-	- **Export Type:** Select an option from the drop-down list. The supported types are Native (.dsnb), Zeppelin, Zupyter, and HTML.
-* Click ![Print Notebook](images/print-icon.png) to print the notebook. You can also print the notebook in PDF format.
-* Click ![Hide code](images/hide-code.png) to hide the code of all paragraphs in the notebook.
-* Click ![Hide results](images/hide-results.png) to hide the results of all the paragraph in the notebook.
-* Click ![Enable read-only](images/read-only.png)  to enable read-only mode for this notebook.
-	>**Note:** The read-only mode is available only for the Oracle Machine Learning Notebooks.
+    * Click ![Clear Results](images/clear-results.png) to clear paragraph results.
+    * Click ![Clear Paragraph Dependencies](images/clear-para-dep-icon.png) clear paragraph dependencies to clear paragraph dependencies.
+    * Click ![Export Notebook](images/export-icon.png) export notebook to export the notebook. You can export the notebook as a ``.dsnb`` file (OML Notebook), ``.zpln`` file (Zeppelin notebook) and ``.ipynb`` file (Jupyter notebook). You have these additional settings while exporting a notebook:
+        ![Export Notebook](images/export-notebook-dialog.png)
+        - **Exclude code:** Click to exclude the code in the notebook paragraphs. The exported notebook will only contain the paragraph outputs.
+        - **Exclude results:** Click to exclude the paragraph output. The exported notebook will only contain the codes in the paragraphs.
+        - **Exclude timestamps:** Click to exclude the timestamps from each paragraph.
+        - **Export Type:** Select an option from the drop-down list. The supported types are Native (.dsnb), Zeppelin, Zupyter, and HTML.
+    * Click ![Print Notebook](images/print-icon.png) to print the notebook. You can also print the notebook in PDF format.
+    * Click ![Hide code](images/hide-code.png) to hide the code of all paragraphs in the notebook.
+    * Click ![Hide results](images/hide-results.png) to hide the results of all the paragraph in the notebook.
+    * Click ![Enable read-only](images/read-only.png)  to enable read-only mode for this notebook.
+        >**Note:** The read-only mode is available only for the Oracle Machine Learning Notebooks.
 
-* Click ![Show panel](images/show-panel.png) to open the settings option in the side panel. The settings option in the side panel are the same settings option available in the paragraph.
-	- This is the screenshot of the settings option on the side panel that open when you click the Show Panel icon. Note that the settings option in the paragraph is hidden when the side panel is open. Click the close icon on the panel to close the pane.
-	![Settings in the panel](images/settings-option-panel.png)
-	- Once you close the edit pane on the right, the settings option in the paragraph are displayed, as shown in the screenshot here.
-	![Settings in the panel](images/settings-option-para.png)
+    * Click ![Show panel](images/show-panel.png) to open the settings option in the side panel. The settings option in the side panel are the same settings option available in the paragraph.
+        - This is the screenshot of the settings option on the side panel that open when you click the Show Panel icon. Note that the settings option in the paragraph is hidden when the side panel is open. Click the close icon on the panel to close the pane.
+        ![Settings in the panel](images/settings-option-panel.png)
+        - Once you close the edit pane on the right, the settings option in the paragraph are displayed, as shown in the screenshot here.
+        ![Settings in the panel](images/settings-option-para.png)
 
-* Click ![Update interpreter](images/update-nb-type.png) to change the interpreter binding to either low, medium, or high.
-* Click ![Update notebook layout](images/update-nb-layout.png) Zeppelin to switch the OML Notebook to either Zeppelin or Jupyter notebook.
+    * Click ![Update interpreter](images/update-nb-type.png) to change the interpreter binding to either low, medium, or high.
+    * Click ![Update notebook layout](images/update-nb-layout.png) Zeppelin to switch the OML Notebook to either Zeppelin or Jupyter notebook.
 
 
 ### Paragraph level features:
 * Click ![Run](images/run-para.png) to run the selected paragraph.
 * Click ![Enter Dependency Mode](images/enter-dep-mode-icon.png) to enter into Dependency Mode. In Dependency Mode, you select and deselect paragraphs to add or remove them as dependents.
 
-	>**Note:** The Paragraph Dependencies feature allows you to add dependencies between paragraphs. The dependents of a paragraph automatically run after the original paragraph is run.
+    >**Note:** The Paragraph Dependencies feature allows you to add dependencies between paragraphs. The dependents of a paragraph automatically run after the original paragraph is run.
 
 * Click ![Comments](images/add-comments-icon.png) to open the Comments dialog. Type in your comments here, and press Enter to add the comment. You can also delete any comments by clicking the corresponding **Delete** icon. Click the comments icon to close the dialog. You can provide comments for each paragraph in a notebook. Paragraphs with comments are indicated by a green dot on the comments icon.
 * Click ![Expand](images/expand-icon.png) to view the notebook paragraph in full screen mode. To view the paragraph in the normal mode, click the collapse icon.
 * Click ![Show Hide Line Numbers](images/showhide-line-nos.png) to show line numbers in the paragraph.
 * Click ![Visibility](images/visibility.png) to view the paragraph title, code, results, and the paragraph settings.
 * Click ![Settings](images/settings.png) to:
-	- **Move up:** Click ![Move up](images/move-up.png) to move the paragraph up in the notebook.
-	- **Move down:** Click ![Move down](images/move-down.png) to move the paragraph down in the notebook.
-	- **Run all Above:** Click ![Move down](images/run-all-above.png) to run all the paragraphs above the current paragraph.
-	- **Run all Below:** Click ![Move down](images/run-all-below1.png) to run all the paragraphs below the current paragraph.
-	- **Clear results:** Click ![Clear results](images/clear-results.png) to clear the paragraph results.
-	- **Open as Embedded Window:** Click ![Copy embedded paragraph path](images/open-embedded-para.png) to view the current paragraph separately in your browser.
-	- **Clone Paragraph:** Click ![Clone paragraph](images/clone-para.png) to clone the paragraph. The paragraph is cloned in the same notebook.
-	- **Disable Run:** Click ![Disable run](images/disable-run.png) to disable running of the paragraph. To enable run, go to **Settings** and click **Enable Run.**
-	- **Delete Paragraph:** Click ![Delete paragraph](images/delete-para.png) to delete the paragraph.
+    - **Move up:** Click ![Move up](images/move-up.png) to move the paragraph up in the notebook.
+    - **Move down:** Click ![Move down](images/move-down.png) to move the paragraph down in the notebook.
+    - **Run all Above:** Click ![Move down](images/run-all-above.png) to run all the paragraphs above the current paragraph.
+    - **Run all Below:** Click ![Move down](images/run-all-below1.png) to run all the paragraphs below the current paragraph.
+    - **Clear results:** Click ![Clear results](images/clear-results.png) to clear the paragraph results.
+    - **Open as Embedded Window:** Click ![Copy embedded paragraph path](images/open-embedded-para.png) to view the current paragraph separately in your browser.
+    - **Clone Paragraph:** Click ![Clone paragraph](images/clone-para.png) to clone the paragraph. The paragraph is cloned in the same notebook.
+    - **Disable Run:** Click ![Disable run](images/disable-run.png) to disable running of the paragraph. To enable run, go to **Settings** and click **Enable Run.**
+    - **Delete Paragraph:** Click ![Delete paragraph](images/delete-para.png) to delete the paragraph.
 * Click HTML to view the paragraph in HTML format.
 * Click Text to view the paragraph in text format.
 * Click Settings to adjust settings of the notebook paragraph output. This setting is specifically applicable to visualizations in graphs, charts, vertical height of paragraph output etc.
@@ -470,54 +469,54 @@ This completes the task of working with various notebook features. To learn more
 ## Task 6 Visualize your Data in OML Notebooks
 
 OML Notebooks offer rich visualization capabilities of your data. The visualizations depend on the type of your dataset.
-The following visualization options are available.  
+The following visualization options are available.
 
-* Table - A table is an arrangement of information or data in rows and columns. Using OML Notebooks, you can create database tables, and also view the information in a tabular format. 
+* Table - A table is an arrangement of information or data in rows and columns. Using OML Notebooks, you can create database tables, and also view the information in a tabular format.
 * Area Chart - An area chart uses lines to connect the data points and fills the area below these lines to the x-axis. Each data series contributes to the formation of a distinct shaded region. This emphasizes its contribution to the overall trend. As the data points fluctuate, the shaded areas expand or contract.
 * Bar Graph - A bar graph is a graphical representation of data in rectangular bars. The length and height  of the bars, depending on the horizontal or vertical orientation, depict the dataset distribution. One axis represents a category, while the other represents values or counts.
 * Funnel Chart - A funnel chart is a graphical representation that resembles the shape of a funnel where each segment gets progressively narrower. The segments are arranged vertically and depict a hierarchy. Within the funnel chart, each segment corresponds to a step or stage in a sequential process.
 * Line Chart - A line chart is a graphical representation used to display data points connected by straight lines.
 * Pie Chart - A pie chart is a graphical representation of data in a circular form, with each slice of the circle representing a fraction that is a proportionate part of the whole.
-* Pyramid Chart - Pyramid charts present your data in a distinctive triangular configuration, horizontally segmented into partitions. Each segment in the pyramid charts represents points or steps in ascending or descending order. 
-* Box Plot - A box plot provides an overview of data distributions in numeric data. It provides general information about the symmetry, skewness, variance, and outliers in a dataset. The box plot uses boxes and lines to depict the data distribution. 
-* Scatter Plot - Scatter plots represent the relationship between two numeric variables in a data set. It represents data points on a two-dimensional plane and show how much one variable is affected by another. The independent variable is plotted on the X-axis, while the dependent variable is plotted on the Y-axis. You can display points by one or more grouping variables such that each group has a distinct color and shape. 
-* Tree Map - A treemap is a visualization composed of nested rectangles, that represent certain categories within a selected dimension and are ordered in a hierarchy, or “tree.” Quantities and patterns can be compared and displayed in a limited chart space. Treemaps also show the relationship of each part (or nested rectangles) to the whole (tree). 
+* Pyramid Chart - Pyramid charts present your data in a distinctive triangular configuration, horizontally segmented into partitions. Each segment in the pyramid charts represents points or steps in ascending or descending order.
+* Box Plot - A box plot provides an overview of data distributions in numeric data. It provides general information about the symmetry, skewness, variance, and outliers in a dataset. The box plot uses boxes and lines to depict the data distribution.
+* Scatter Plot - Scatter plots represent the relationship between two numeric variables in a data set. It represents data points on a two-dimensional plane and show how much one variable is affected by another. The independent variable is plotted on the X-axis, while the dependent variable is plotted on the Y-axis. You can display points by one or more grouping variables such that each group has a distinct color and shape.
+* Tree Map - A treemap is a visualization composed of nested rectangles, that represent certain categories within a selected dimension and are ordered in a hierarchy, or “tree.” Quantities and patterns can be compared and displayed in a limited chart space. Treemaps also show the relationship of each part (or nested rectangles) to the whole (tree).
 * Sun-burst - The sunburst chart is typically used to visualize hierarchical data structures - with part-to-whole relationships in data depicted additionally.
 * Tag Cloud - A tag cloud is a visual representation of the most popular words (or tags) found in free-form text.
 * Maps - Map plots display data points on a geographical map.
 
-To visualize your data, let's consider the _Test Notebook_ that you created in **Task 3-Create a Notebook and Define Paragraphs using the md, SQL, PL/SQL, Python, and R Interpreters** in this lab. 
+To visualize your data, let's consider the _Test Notebook_ that you created in **Task 3-Create a Notebook and Define Paragraphs using the md, SQL, PL/SQL, Python, and R Interpreters** in this lab.
 
 1. Open the _Test Notebook_ and go to the paragraph where you created and viewed the Iris dataset in a table. The tabular format presents the data in rows and columns. The Iris data set contains:
-	* Three classes (three different species of the Iris flower) - Setosa, Versicolor, and Virginica. 
-	* Four numeric properties about those classes - Sepal Length, Sepal Width, Petal Length, and Petal Width. 
+    * Three classes (three different species of the Iris flower) - Setosa, Versicolor, and Virginica.
+    * Four numeric properties about those classes - Sepal Length, Sepal Width, Petal Length, and Petal Width.
 
-	![View IRIS table](images/iris-temp-table.png)
+    ![View IRIS table](images/iris-temp-table.png)
 
-2. On the paragraph notebook toolbar, click on the pie chart icon. The tabular data is now rendered in a pie chart. The size of each slice of the pie chart represents a fraction that is proportionate to the whole. It also depicts the percentage of each class. Hover your cursor over each slice to view additional details about the respective class it represents. 	
+2. On the paragraph notebook toolbar, click on the pie chart icon. The tabular data is now rendered in a pie chart. The size of each slice of the pie chart represents a fraction that is proportionate to the whole. It also depicts the percentage of each class. Hover your cursor over each slice to view additional details about the respective class it represents.
 
-	![pie-chart](images/pie-chart.png)
+    ![pie-chart](images/pie-chart.png)
 
-3. You may also visualize this dataset in a box plot by clicking on the box plot icon. The box plot shows the data distribution of the 3 classes - Setosa, Versicolor, and Virginica. Hover your cursor over each slice to view additional details such as the inter-quartile ranges and quartiles, outliers (additional customization required) and so on for each class. This box plot displays the data for one property (sepal length) for the three classes. You can customize the box plot view all the properties of the three classes. 
+3. You may also visualize this dataset in a box plot by clicking on the box plot icon. The box plot shows the data distribution of the 3 classes - Setosa, Versicolor, and Virginica. Hover your cursor over each slice to view additional details such as the inter-quartile ranges and quartiles, outliers (additional customization required) and so on for each class. This box plot displays the data for one property (sepal length) for the three classes. You can customize the box plot view all the properties of the three classes.
 
-	Visualization of the data in a box plot.  
+    Visualization of the data in a box plot.
 
-	![boxplot](images/boxplot1.png)
-	 
-4. The output in any of the visualization option depends on the default visualization behavior. The tool automatically selects the columns to show. You can change these settings. 
+    ![boxplot](images/boxplot1.png)
 
-	Click the Settings icon ![Settings icon](images/settings-icon.png) to open the Settings dialog. 
-	* In the **Setup** tab, you have the option to increase or decrease the height of the box plot, select or deselect columns (series) to display, and so on.
-	![Setup](images/setup-tab.png)
+4. The output in any of the visualization option depends on the default visualization behavior. The tool automatically selects the columns to show. You can change these settings.
 
-	* In the **Customization** tab, you have the option to customize the layout, define values for the interquartile range (specific to boxplot), define the maximum number of elements, add labels to X axis and Y axis, change the display color, and even add description to the chart.
-	![Customization](images/customization-tab.png)
+    Click the Settings icon ![Settings icon](images/settings-icon.png) to open the Settings dialog.
+    * In the **Setup** tab, you have the option to increase or decrease the height of the box plot, select or deselect columns (series) to display, and so on.
+    ![Setup](images/setup-tab.png)
 
-	For details about the Iris dataset visualization, and all the other visualization options, settings, and customizations, see [Lab 3: Visualize Data in Oracle Machine Learning Notebooks](https://oracle-livelabs.github.io/oml/oml/workshops/freetier/index.html?lab=oml-nb-visualizations) in the workshop _Introduction to Oracle Machine Learning Notebooks_.
+    * In the **Customization** tab, you have the option to customize the layout, define values for the interquartile range (specific to boxplot), define the maximum number of elements, add labels to X axis and Y axis, change the display color, and even add description to the chart.
+    ![Customization](images/customization-tab.png)
 
-This completes the task of visualizing your data in a notebook. 
+    For details about the Iris dataset visualization, and all the other visualization options, settings, and customizations, see [Lab 3: Visualize Data in Oracle Machine Learning Notebooks](https://oracle-livelabs.github.io/oml/oml/workshops/freetier/index.html?lab=oml-nb-visualizations) in the workshop _Introduction to Oracle Machine Learning Notebooks_.
 
-To know more about the advanced options available in Oracle Machine Learning Notebook, see [Lab 6: Advanced Options in Oracle Machine Learning Notebooks](https://oracle-livelabs.github.io/oml/oml/workshops/freetier/index.html?lab=adv-notebooks-options) in the workshop _Introduction to Oracle Machine Learning Notebooks._ 
+This completes the task of visualizing your data in a notebook.
+
+To know more about the advanced options available in Oracle Machine Learning Notebook, see [Lab 6: Advanced Options in Oracle Machine Learning Notebooks](https://oracle-livelabs.github.io/oml/oml/workshops/freetier/index.html?lab=adv-notebooks-options) in the workshop _Introduction to Oracle Machine Learning Notebooks._
 
 You may now **proceed to the next lab**.
 
