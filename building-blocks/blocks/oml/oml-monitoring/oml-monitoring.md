@@ -133,7 +133,7 @@ To create a data monitor:
 
     ![OML UI homepage](images/homepage-data-monitor.png)
 
-    Alternatively, you may open the Data Monitor page from the left navigation menu. Click on the ![](images/icon-cloud.png) icon to open the left navigation menu, expand **Monitoring** and then click **Data** to open the Data Monitors page.
+    Alternatively, you may open the Data Monitor page from the left navigation menu. Click on the ![icon](images/icon-cloud.png) icon to open the left navigation menu, expand **Monitoring** and then click **Data** to open the Data Monitors page.
 
     ![Data in Left Navigation](images/left-nav-data.png)
 
@@ -290,7 +290,7 @@ We will begin by creating an AutoML Experiment to create and deploy a few machin
     * Deploy the machine learning models: After the experiment `Prediction of Global Active Power` runs successfully, follow the steps in _Lab 5 Task 3: Deploy a Top Model to Oracle Machine Learning Services_ to deploy each of the models built by the experiment to OML Services.
     ![Deploy Models](images/leaderboard-models-deploy.png)
 
-2. Let's begin with creating a model monitor. Click on the ![](images/icon-cloud.png) icon to open the left navigation menu. Expand **Monitoring** and then click **Models** to open the Model Monitors page.
+2. Let's begin with creating a model monitor. Click on the ![icon](images/icon-cloud.png) icon to open the left navigation menu. Expand **Monitoring** and then click **Models** to open the Model Monitors page.
     ![Left Navigation - Models](images/left-nav-models.png)
 
     Alternatively, on the Oracle Machine Learning UI homepage, you can click **Model Monitors** to open the Model Monitors page.
@@ -424,8 +424,8 @@ The computed details of the model features are:
 
     ![Model Monitor Details - Feature Impact](images/feature-impact1-logscale-on.png)
     * Click **Log Scale** to view the feature impact computation on a logarithmic scale.
-    * Click ![](images/icon-line-chart.png) to view the feature impact computation in a line graph.
-    * Click ![](images/icon-table.png) to view the feature impact computation in a tabular format.
+    * Click ![icon](images/icon-line-chart.png) to view the feature impact computation in a line graph.
+    * Click ![icon](images/icon-table.png) to view the feature impact computation in a tabular format.
     * Click **Limit the most impactful features to** drop down list to select a value.
 
     In this screenshot, the feature `GLOBAL_INTENSITY`, that is, the global minute-averaged current intensity of the household electric consumption is seen to have the maximum impact on the model `NN_83B18FB175` as compared to the other features.
